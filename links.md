@@ -25,11 +25,14 @@ internet and *not* an algorithm! Swag!
 * [PNG (Portable Network Graphics) Home Site](http://www.libpng.org/pub/png/) —
   a resource hub for that newfangled[^oldfangled] *PNG* image format for them
   there interwebs. The site reeks of mid-'90s design, because that's what it is.
-  It's gorgeous.
+  It's gorgeous
 * [Vintage 3D](https://www.vintage3d.org/): "A _carnival ride_" —
   [CRD](https://gekk.info/){:.noexternal}
 
 [^oldfangled]: If you're in 1995.
+
+## Miscellaneous pages
+* [xkcd 3338](https://xkcd.com/3338/) — I think you can guess why I linked this
 
 ## Fun
 * [www.&#x200B;the&#x200B;most&#x200B;amazing&#x200B;website&#x200B;on&#x200B;the&#x200B;internet&#x200B;.com](http://www.themostamazingwebsiteontheinternet.com/)
